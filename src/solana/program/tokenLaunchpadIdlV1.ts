@@ -1,3 +1,4 @@
+// @deprecated - OLD IDL please use the latest version in this folder
 export default {
   version: '0.1.0',
   name: 'token_launchpad',
